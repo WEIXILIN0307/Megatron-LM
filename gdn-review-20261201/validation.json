@@ -1,0 +1,89 @@
+[
+  {
+    "pr": "9712",
+    "commit": "e1c4a522f380d0ee0ede050af2667c694babd38c",
+    "status": "",
+    "exit_code": 0,
+    "ranks": {
+      "rank-0": {
+        "passed": 12
+      }
+    },
+    "note": "Candidate scope validation",
+    "logs": "gdn2-eager",
+    "commands": "gdn2-eager/command.json"
+  },
+  {
+    "pr": "8308",
+    "commit": "2283a4deddd2de0fc397a674c90ad2a6ea3f7735",
+    "status": "",
+    "exit_code": 0,
+    "ranks": {
+      "rank-0": {
+        "passed": 3
+      }
+    },
+    "note": "Candidate single-GPU mixed, same-layer, and GDN2 graph",
+    "logs": "graph-single",
+    "commands": "graph-single/command.json"
+  },
+  {
+    "pr": "8308",
+    "commit": "2283a4deddd2de0fc397a674c90ad2a6ea3f7735",
+    "status": "",
+    "exit_code": 0,
+    "ranks": {
+      "rank-0": {
+        "passed": 2
+      },
+      "rank-1": {
+        "passed": 2
+      }
+    },
+    "note": "Candidate TP2+SP and PP2, NCCL_P2P_DISABLE=1",
+    "logs": "graph-two-rank",
+    "commands": "graph-two-rank/command.json"
+  },
+  {
+    "pr": "8308",
+    "commit": "7ec7bda873319ce88d095b563a1073544e9edca5",
+    "status": "",
+    "exit_code": 0,
+    "ranks": {
+      "rank-0": {
+        "passed": 1
+      }
+    },
+    "note": "Original PR head native GPT GDN+MoE probe: two active scopes",
+    "logs": "graph-original-gpt-control",
+    "commands": "graph-original-gpt-control/command.json"
+  },
+  {
+    "pr": "8308",
+    "commit": "7ec7bda873319ce88d095b563a1073544e9edca5",
+    "status": "",
+    "exit_code": 1,
+    "ranks": {
+      "rank-0": {
+        "failed": 1
+      }
+    },
+    "note": "Norm-only control: unjoined work during capture, no recurrence offload",
+    "logs": "graph-norm-only-control",
+    "commands": "graph-norm-only-control/command.json"
+  },
+  {
+    "pr": "8543",
+    "commit": "b7dbb98f2414d77f848d534cd0b67c17838f88e1",
+    "status": "",
+    "exit_code": 0,
+    "ranks": {
+      "rank-0": {
+        "passed": 10
+      }
+    },
+    "note": "Candidate SM120 eager, graph, and cache kwargs",
+    "logs": "precision",
+    "commands": "precision/command.json"
+  }
+]

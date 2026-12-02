@@ -1,0 +1,13 @@
+{
+  "rank": 0,
+  "collected": 1,
+  "exit_code": 0,
+  "outcomes": [
+    {
+      "nodeid": "probes/test_graph_gdn_norm_20261201.py::test_whole_gdn_moe_graph_offloads_recurrence_and_mlp_norm",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    }
+  ]
+}
